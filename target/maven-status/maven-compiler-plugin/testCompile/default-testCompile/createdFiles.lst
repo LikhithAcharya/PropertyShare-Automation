@@ -1,0 +1,10 @@
+propertyshare\testCases\RegistrationTest.class
+propertyshare\utilities\ExtentReporterNG.class
+propertyshare\utilities\Retry.class
+propertyshare\utilities\TestTransformer.class
+propertyshare\testBase\Base.class
+propertyshare\testCases\LoginTest.class
+propertyshare\utilities\ExcelReader.class
+propertyshare\utilities\DataProviders.class
+propertyshare\testCases\LoginDatDrivenTest.class
+propertyshare\testCases\SignUpTest.class

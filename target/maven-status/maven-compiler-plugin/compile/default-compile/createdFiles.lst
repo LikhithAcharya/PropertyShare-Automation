@@ -1,0 +1,6 @@
+pageObjects\SignUpPage.class
+pageObjects\LoginPage.class
+pageObjects\BaseComponents.class
+pageObjects\HomePage.class
+pageObjects\MyAccountPage.class
+pageObjects\RegistrationPage.class

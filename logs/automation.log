@@ -1,0 +1,4 @@
+2025-10-02 17:27:00.314 [main] INFO  propertyshare.testBase.Base - Clicked on Sign In on  Navigation bar
+2025-10-02 17:27:02.234 [main] INFO  propertyshare.testBase.Base - Entered email for login
+2025-10-02 17:27:02.329 [main] INFO  propertyshare.testBase.Base - Entered password for login
+2025-10-02 17:27:02.396 [main] INFO  propertyshare.testBase.Base - Clicked on login button for login function
